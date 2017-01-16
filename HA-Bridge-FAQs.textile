@@ -11,7 +11,7 @@ h2. General FAQs
 * "The HUE app says I need to update the bridge, how do I do that?":#HUEReleaseVersion
 * "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
 * "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
-* "How do I update the ha-bridge jar file?":#update"
+* "How do I update the ha-bridge jar file?":#update
 
 h3=. General
 
