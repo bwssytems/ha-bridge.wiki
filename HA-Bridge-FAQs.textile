@@ -36,7 +36,7 @@ h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party 
 
 h4. <a name="HUEv2">Q:</a> How come the Philips HUE app ver 2 will create rooms with the ha-bridge?
 
-*A:* NO, the ha-bridge only emulates the Philips HUE bridge functionality, not the memory at this time.  You can configure one device on the ha-bridge using the the [Multiple Call Construct](https://github.com/bwssytems/ha-bridge#multiple-call-construct) to replicate rooms.
+*A:* The ha-bridge only emulates the Philips HUE bridge functionality, not the memory at this time.  You can configure one device on the ha-bridge using the the [Multiple Call Construct](https://github.com/bwssytems/ha-bridge#multiple-call-construct) to replicate rooms.
 
 h4. <a name="Hb_Hk">Q:</a> Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?
 
