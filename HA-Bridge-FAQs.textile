@@ -1,11 +1,15 @@
 h2. General FAQs
 * "Why did you build the Home Automation Bridge?":#why
 * "What does the ha-bridge integrate/work with?":#workswith
-* "Can voice commands other than: ON, OFF and DIM be used?":#commands
+* "What is the prefered method to auto-start the ha-bridge?":#autostart
+* "Does discovery of the ha-bridge by Alexa or Google Home require a physical device?":#device
+* "Can I control Philips HUE bulbs directly with the habridge?":#HUEcontrol
+* "Can voice commands other than: ON, OFF and DIM/BRIGHT be used?":#commands
 * "Can I change Alexa's reply from 'OK' to something else?":#reply
 * "Can I get Alexa to respond with information, like temperature or device state?":#response
 * "Can I use the ha-bridge with official and third party apps that work with Philips HUE?":#apps
-* "How come the Philips HUE app ver 2 will create rooms with the ha-bridge?":#HUEv2
+* "The HUE app says I need to update the bridge, how do I do that?":#HUEReleaseVersion
+* "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
 * "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
 
 h3=. General
@@ -18,9 +22,21 @@ h4. <a name="workswith">Q:</a> What does the ha-bridge integrate/work with?
 
 *A:* The ha-bridge has helpers to build devices for the gateway for the Logitech Harmony Hub, Vera, Vera Lite or Vera Edge, Nest and the ability to proxy all of your real Hue bridges behind this bridge.  Alternatively the Bridge supports custom calls as well using http/https/udp and tcp such as the LimitlessLED/MiLight bulbs using the UDP protocol. Binary data is supported with UDP/TCP.  Also Script or Command Execution are supported as well. 
 
-h4. <a name="commands">Q:</a> Can voice commands other than: ON, OFF and DIM be used?
+h4. <a name="autostart">Q:</a> What is the prefered method to auto-start the ha-bridge?
 
-*A:* NO, the ha-bridge emulates a Philips HUE bridge.  The interactions between a Philips HUE and and Amazon Echo are determined by Philips and Amazon.  They are not changeable by the ha-bridge, so only: ON, OFF and DIM verbal commands are available.
+*A:* The _preferred_ start-up method for next gen Linux systems (this includes the Raspberry Pi), is systemctl.   The "README":https://github.com/bwssytems/ha-bridge#automation-on-linux-systems details configuration of the systemctl method.  You can also "start the ha-bridge from the command line":https://github.com/bwssytems/ha-bridge#run, but this may cause problems with setting the default configured HTTP port 80 used to access the ha-bridge configuration page.  NOTE ON RC.LOCAL: Due to the way network subsystem is brought up on the pi, it uses the new systemctl to start services. The old style runlevel setup, which rc.local is part of does not get the benefit of knowing if the network has been fully realized. Starting ha-bridge from rc.local on next gen systems will cause unexpected results and issues with discovering registered devices.  
+
+h4. <a name="device">Q:</a> Does discovery of the ha-bridge by Alexa or Google Home require a physical device?
+
+*A:* The ha-bridge requires a physical Amazon Echo, Dot, Tap or Google Home device and does not work with prototype devices built using the Alexa Voice Service e.g. Amazon's Alexa AVS Sample App and Sam Machin's AlexaPi. The AVS version does not have any capability for Hue Bridge discovery!
+
+h4. <a name="HUEcontrol">Q:</a> Can I control Philips HUE bulbs directly with the habridge?
+
+*A:* The ha-bridge software does not control Philips Hue devices directly. A physical Philips Hue Hub is required for that, by which the ha-bridge can then proxy all of your real Hue bridges behind this bridge.
+
+h4. <a name="commands">Q:</a> Can voice commands other than: ON, OFF and DIM/BRIGHT be used?
+
+*A:* NO, the ha-bridge emulates a Philips HUE bridge.  The interactions between a Philips HUE and and Amazon Echo are determined by Philips and Amazon.  They are not changeable by the ha-bridge, so only: ON, OFF and DIM/BRIGHT verbal commands are available.
 
 h4. <a name="reply">Q:</a> Can I change Alexa's reply from 'OK' to something else?
 
@@ -34,7 +50,11 @@ h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party 
 
 *A:* YES, the ha-bridge can be discovered and used by most official and third party apps that work with Philips HUE.  Note that if automatic discovery of the ha-bridge by the app fails, you may need to use manual IP entry in the app.  This is rarely necessary, as most if not all apps will auto discover the ha-bridge.
 
-h4. <a name="HUEv2">Q:</a> How come the Philips HUE app ver 2 will create rooms with the ha-bridge?
+h4. <a name="HUEReleaseVersion">Q:</a> The HUE app says I need to update the bridge, how do I do that?
+
+*A:* For ha-bridge versions <= 3.5.1, the emulated Philips HUE firmware version was hard coded.  The ha-bridge version 4.0.0 (currently in beta testing) Bridge Control page has an Emulate Hue Hub Version input.  Check "Philips release notes webpage":http://www2.meethue.com/en-us/release-notes/bridge/ for the latest firmware version.
+
+h4. <a name="HUEv2rooms">Q:</a> How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?
 
 *A:* The ha-bridge only emulates the Philips HUE bridge functionality, not the memory at this time.  You can configure one device on the ha-bridge using the the "Multiple Call Construct":https://github.com/bwssytems/ha-bridge#multiple-call-construct to replicate rooms.
 
