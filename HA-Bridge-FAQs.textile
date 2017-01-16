@@ -20,7 +20,7 @@ h4. <a name="why">Q:</a> Why did you build the Home Automation Bridge?
 
 h4. <a name="workswith">Q:</a> What does the ha-bridge integrate/work with?
 
-*A:* The ha-bridge has helpers to build devices for the gateway for the Logitech Harmony Hub, Vera, Vera Lite or Vera Edge, Nest and the ability to proxy all of your real Hue bridges behind this bridge.  Alternatively the Bridge supports custom calls as well using http/https/udp and tcp such as the LimitlessLED/MiLight bulbs using the UDP protocol. Binary data is supported with UDP/TCP.  Also Script or Command Execution are supported as well. 
+*A:* The ha-bridge has helpers to build devices for the gateway for the Logitech Harmony Hub, Vera, Vera Lite or Vera Edge, Nest & HAL and the ability to proxy all of your real Hue bridges behind this bridge.  Alternatively the Bridge supports custom calls as well using http/https/udp and tcp such as the LimitlessLED/MiLight bulbs using the UDP protocol. Binary data is supported with UDP/TCP.  Also Script or Command Execution are supported as well. 
 
 h4. <a name="autostart">Q:</a> What is the prefered method to auto-start the ha-bridge?
 
