@@ -68,7 +68,7 @@ h4. <a name="update">Q:</a> How do I update the ha-bridge jar file?
 *A:* This answer assumes you use the _preferred_ systemctl method to auto-start the ha-bridge.  It also assumes you decided to rename the ha-bridge jar file simply "ha-bridge.jar", so you do not have to update the startbridge.sh file each time.
 # We need to stop the habridge service (if running):
 <pre><code>$ sudo systemctl stop habridge</code></pre>
-# Navigate to the folder where you installed ha-bridge, (use your folder name if not "habridge"):
+# Navigate to where you installed ha-bridge, (use your folder name if not "habridge"):
 <pre><code>$ cd habridge</code></pre>
 # Then rename the existing ha-bridge.jar to something you'll remember or understand:
 <pre><code>$ mv ha-bridge.jar ha-bridge-ARCHIVE.jar</code></pre>
