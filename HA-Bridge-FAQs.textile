@@ -11,6 +11,7 @@ h2. General FAQs
 * "The HUE app says I need to update the bridge, how do I do that?":#HUEReleaseVersion
 * "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
 * "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
+* "How do I update the ha-bridge jar file?":#update"
 
 h3=. General
 
@@ -61,3 +62,19 @@ h4. <a name="HUEv2rooms">Q:</a> How come the Philips HUE app ver 2 can't create 
 h4. <a name="Hb_Hk">Q:</a> Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?
 
 *A:* Not yet, however connectivity between Homebridge and/or Apple HomeKit has been requested a few times.  We are currently looking at "how Homebridge automatically finds the udp and/or tcp commands":https://github.com/bwssytems/ha-bridge/issues/366 and configures for the user.
+
+h4. <a name="update">Q:</a> How do I update the ha-bridge jar file?
+
+*A:* This answer assumes you use the _preferred_ systemctl method to auto-start the ha-bridge.  It also assumes you decided to rename the ha-bridge jar file simply "ha-bridge.jar", so you do not have to update the startbridge.sh file each time.
+# We need to stop the habridge service (if running):
+<pre><code>$ sudo systemctl stop habridge</code></pre>
+# Navigate to the folder where the ha-bridge.jar file 'lives', (use your folder name if not "habridge"):
+<pre><code>$ cd habridge</code></pre>
+# Then rename the existing ha-bridge.jar to something you'll remember or understand:
+<pre><code>$ mv ha-bridge.jar ha-bridge-ARCHIVE.jar</code></pre>
+# Download the release you wish to update to, (where {VERSION} is the version number): 
+<pre><code>$ wget https://github.com/bwssytems/ha-bridge/releases/download/{VERSION}/ha-bridge-{VERSION}.jar</code></pre>
+# Now rename the downloaded file, (where {VERSION} is the version number):
+<pre><code>$ mv ha-bridge-{VERSION}.jar ha-bridge.jar</code></pre>
+# Lastly we need to restart the habridge service:
+<pre><code>$ sudo systemctl start habridge</code></pre>
