@@ -14,6 +14,7 @@ h2. General FAQs
 * "How do I update the ha-bridge jar file?":#update
 * "How does the new item entries work?":#entries
 * "How does the new filterIPs work?":#filter
+* "How do I use the new editing features to make a Multi-Command?":#multicmd
 
 h3=. General
 
@@ -138,3 +139,16 @@ Turn on Lights in Bedroom 3 (http://api.call.here/3) - Restricted to Echo 3 (10.
 Device: "Lights"
 On URL: [{"item":"http://api.call.here/1", "httpVerb":"POST", "httpBody":"value1=1&value2=2","type":"httpDevice","filterIPs":"10.1.1.1"},{"item":"http://api.call.here/2", "httpVerb":"POST", "httpBody":"value1=1&value2=2","type":"httpDevice","filterIPs":"10.2.2.2"},{"item":"http://api.call.here/3", "httpVerb":"POST", "httpBody":"value1=1&value2=2","type":"httpDevice","filterIPs":"10.3.3.3"}]
 ```
+h4. <a name="multicmd">Q:</a> How do I use the new editing features to make a Multi-Command?
+
+*A:* The new editing allows you to generate a URL in one tab and keep adding to that URL by switching tabs before you add the device.
+
+For Example:
+# go to vera devices tab, generate your first device in the list
+# this takes you to the edit tab
+# go to another tab and generate another device.
+# you will see that it appended the new device!
+
+Voila!
+
+You can do this to an existing device by editing it and then going to another tab.
