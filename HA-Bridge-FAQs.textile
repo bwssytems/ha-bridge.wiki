@@ -12,6 +12,7 @@ h2. General FAQs
 * "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
 * "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
 * "How do I update the ha-bridge jar file?":#update
+* "How does the new item entries work?":#entries
 
 h3=. General
 
@@ -78,3 +79,10 @@ h4. <a name="update">Q:</a> How do I update the ha-bridge jar file?
 <pre><code>$ mv ha-bridge-{VERSION}.jar ha-bridge.jar</code></pre>
 # Lastly we need to restart the habridge service:
 <pre><code>$ sudo systemctl start habridge</code></pre>
+
+h4. <a name="entries">Q:</a> How does the new item entries work?
+
+*A:* Urls now are created with specifiic information per call. All devices have the multi command construct:
+```
+[{"item":<a String that is quoted or another JSON object>,"type":"<atype>"."count":X."delay":X."filterIPs":"<comma separated list of IP addresses that are valid>"."httpVerb":"<GET,PUT,POST>","httpBody":"<body info>","httpHeaders":[{"name":"header name","value":"header value"},{"name":"another header","value":"another value"}],"contentType":"<http content type i.e application/json>"},{"item":<another item>,"type":"<aType>"}]
+```
