@@ -8,7 +8,7 @@ h2. General FAQs
 * "Can I change Alexa's reply from 'OK' to something else?":#reply
 * "Can I get Alexa to respond with information, like temperature or device state?":#response
 * "Can I use the ha-bridge with official and third party apps that work with Philips HUE?":#apps
-* "The HUE app says I need to update the bridge, how do I do that?":#HUEReleaseVersion
+* "The HUE app says I need to update the firmware version, how do I do that?":#HUEReleaseVersion
 * "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
 * "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
 * "How do I update the ha-bridge jar file?":#update
@@ -54,7 +54,7 @@ h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party 
 
 *A:* YES, the ha-bridge can be discovered and used by most official and third party apps that work with Philips HUE.  Note that if automatic discovery of the ha-bridge by the app fails, you may need to use manual IP entry in the app.  This is rarely necessary, as most if not all apps will auto discover the ha-bridge.
 
-h4. <a name="HUEReleaseVersion">Q:</a> The HUE app says I need to update the bridge, how do I do that?
+h4. <a name="HUEReleaseVersion">Q:</a> The HUE app says I need to update the firmware version, how do I do that?
 
 *A:* For ha-bridge versions <= 3.5.1, the emulated Philips HUE firmware version was hard coded.  The ha-bridge version 4.0.0 (currently in beta testing) Bridge Control page has an Emulate Hue Hub Version input.  Check "Philips release notes webpage":http://www2.meethue.com/en-us/release-notes/bridge/ for the latest firmware version.
 
