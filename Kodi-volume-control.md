@@ -2,21 +2,20 @@
 
 <!-- toc -->
 
+- [Overview](#overview)
 - [Kodi: Enable the web server and remote control](#kodi-enable-the-web-server-and-remote-control)
 - [Controlling Kodi using a browser](#controlling-kodi-using-a-browser)
 - [ha-bridge: Setting up the custom device](#ha-bridge-setting-up-the-custom-device)
-      - [Name](#name)
-      - [On Items](#on-items)
-      - [Dim Items](#dim-items)
-      - [Off Items](#off-items)
-      - [Add the new device](#add-the-new-device)
 - [ha-bridge: test the device](#ha-bridge-test-the-device)
+- [Controlling the device](#controlling-the-device)
 - [Examples of other devices you can setup](#examples-of-other-devices-you-can-setup)
-      - [toggle fullscreen](#toggle-fullscreen)
-      - [Switching user profiles](#switching-user-profiles)
+  * [Toggle Fullscreen](#toggle-fullscreen)
+  * [Switching user profiles](#switching-user-profiles)
 - [The Kodi Alexa Custom Skill](#the-kodi-alexa-custom-skill)
 
 <!-- tocstop -->
+
+## Overview
 
 You can use dim commands to set the software volume level in Kodi using a percentage value.
 
@@ -133,11 +132,11 @@ If you can’t get it to work in a browser then you won’t be able to get it to
 
 Open your ha-bridge configuration in your browser and open the **Add/Edit** tab.
 
-##### Name
+**Name**
 
 Give the device a unique name that doesn’t include **“volume”** as it will cause conflicts with the Echo’s built in volume controls. A device name of **“kodi sound”** works well, if you are having trouble getting Alexa to hear "kodi" correctly, you can also try "cody", though "kodi" does work.
 
-##### On Items
+**On Items**
 
 **Type**
 
@@ -173,19 +172,19 @@ Select **application/json** from the dropdown
 Click Add
 
 
-##### Dim Items
+**Dim Items**
 
 Enter exactly the same information as the **On Item** for all the fields 
 
 The only difference is the **HTTP Body (body args)** where instead of a number we are going to put `${intensity.percent}` which will allow ha-bridge to replace it with the spoken value it hears. 
 
-```json
+```
 {"jsonrpc":"2.0","method":"Application.SetVolume","params":{"volume":${intensity.percent}},"id":1}
 ```
 
 Don't forget to set the content type and Click Add
 
-##### Off Items
+**Off Items**
 
 Enter exactly the same information as the prevous two and for **HTTP Body (body args)** we use the same as the **On Item** but instead of `{"volume":100}` we want `{"volume":0}` which will mute the sound.
 
@@ -193,7 +192,7 @@ Enter exactly the same information as the prevous two and for **HTTP Body (body 
 {"jsonrpc":"2.0","method":"Application.SetVolume","params":{"volume":0},"id":1}
 ```
 
-##### Add the new device
+**Add the new device**
 
 Click the BLUE button at the top of the page **Add Bridge Device** 
 
@@ -203,33 +202,38 @@ You should have something that looks like this:
 
 [Link to fullsize screenshot](http://i.imgur.com/r5a5cLJ.jpg)
 
-----
 
 ## ha-bridge: test the device
 
 Open the **Bridge Devices** and click the **Test On** **Test Dim** **Test Off** buttons with Kodi playing something.
 
-##Alexa: controlling the device
+----
+
+## Controlling the device
 
 You can use the commands as listed in the [README](https://github.com/bwssytems/ha-bridge#ask-alexa)
 
-“Set Kodi Sound to 50 percent”
-“Dim Kodi Sound to 70 percent”
+:speaking_head:  "Set Kodi Sound to 50 percent"
 
-“Turn on Kodi Sound”
-“Turn off Kodi Sound”
+:speaking_head:  "Dim Kodi Sound to 70 percent"
 
-"Turn up Kodi Sound"
-"Turn down Kodi Sound"
+:speaking_head:  "Turn on Kodi Sound"
 
+:speaking_head:  "Turn off Kodi Sound"
 
-:tada: Enjoy
+:speaking_head:  "Turn up Kodi Sound"
+
+:speaking_head:  "Turn down Kodi Sound"
+
+Enjoy
+
+:tada:
 
 ----
 
 ## Examples of other devices you can setup
 
-##### toggle fullscreen
+### Toggle Fullscreen
 
 Using **Input.ExecuteAction** you can send button presses to Kodi.
 
@@ -241,7 +245,7 @@ With a device name of **"Kodi fullscreen"** you would say:
 
 There are 200 "Actions" you can use, [See the official Kodi Wiki for more info](http://kodi.wiki/view/JSON-RPC_API/v6#Input.Action)    
 
-##### Switching user profiles
+### Switching user profiles
 
 If you have multiple user profiles in Kodi you can turn them on or off
 
@@ -292,7 +296,3 @@ and 70+ more
 [kodi-alexa on GitHub](https://github.com/m0ngr31/kodi-alexa)
 
 :warning: It is fairly complicated to setup requiring developer accounts on Amazon and an AWS account. Also it requires you to forward a port using your router exposing your local network. This is perfectly safe if you know what you are doing, which means you know that port forwarding is very risky, so have setup HTTPS for a secure connection to your local network, and are using a reverse proxy on a non standard secure port.
-
-
-
-
