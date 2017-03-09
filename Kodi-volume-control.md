@@ -20,9 +20,9 @@
 
 You can use dim commands to set the software volume level in Kodi using a percentage value.
 
-"Alexa, set Kodi Sound to 50 percent”
+:speaking_head:  _"Alexa, set Kodi Sound to 50 percent”_
 
-“Alexa, turn on Kodi Sound” 
+:speaking_head:  _"Alexa, turn on Kodi Sound"_
 
 ----
 
@@ -40,7 +40,7 @@ You can use dim commands to set the software volume level in Kodi using a percen
 
 In Kodi navigate to Settings/Services/Control
 
-:speech_balloon: _you may need to change the settings level to see the available options (screenshot below is set to expert)_
+:speech_balloon: - _you may need to change the settings level to see the available options (screenshot below is set to expert)_
 
 ![Kodi Services Control](http://kodi.wiki/images/thumb/b/b3/Services_control.JPG/900px-Services_control.JPG)
 
@@ -53,7 +53,7 @@ Change the settings to:
 - Allow remote control from applications on this system
 - Allow remote control from applications on other systems
 
-:speech_balloon: _you might find it easier to type the details out into a text file then paste into Kodi_
+:speech_balloon: - _you might find it easier to type the details out into a text file then paste into Kodi_
 
 ----
 
@@ -61,9 +61,9 @@ Change the settings to:
 
 Before we set up ha-bridge to adjust the volume, we are going to change the volume using a URL and a browser to make sure that side of things is working correctly.
 
-:speech_balloon: _this next section might seem a little long winded and if you know what you are doing then feel free to jump ahead_ 
+:speech_balloon: - _this next section might seem a little long winded and if you know what you are doing then feel free to jump ahead_ 
 
-**1. Can we access the webserver on Kodi**
+**1. Can we access the web server on Kodi**
 
 Open a browser in an incognito window and type in the ip address of the Kodi box and the port number you noted in the previous step (making sure Kodi is running).
 
@@ -79,7 +79,7 @@ Click cancel
 
 We need to log into the Kodi web server without having to fill in the popup each time. There is a way you can do this by putting the username and password in the URL.
 
-⚠️ It is generally not a good idea to use this method as it does put your password in clear view, but for your local network it is fine. If you are accessing your Kodi box from outside the local network it is assumed you already know what you are doing.
+⚠️ - It is generally not a good idea to use this method as it does put your password in clear view, but for your local network it is fine. If you are accessing your Kodi box from outside the local network it is assumed you already know what you are doing.
 
 **3. Can we access JSON-RPC on Kodi**
 
@@ -121,7 +121,7 @@ Make sure something is playing in Kodi then test the combined URL/JSON in a brow
 
 Kodi should adjust the volume accordingly, try a few different levels to be sure it is working correctly. 
 
-:speech_balloon: _The browser will reformat the URL each time you press return so don’t build the URL in the browser bar without making a copy first. Ideally build the URL in a text document which you can easily edit and then copy/paste each time_
+:speech_balloon: - _The browser will reformat the URL each time you press return so don’t build the URL in the browser bar without making a copy first. Ideally build the URL in a text document which you can easily edit and then copy/paste each time_
 
 You should now be able to control the volume of Kodi using the structured URL you built above in a browser.
 
@@ -237,7 +237,7 @@ Using **Input.ExecuteAction** you can send button presses to Kodi.
 
 With a device name of **"Kodi fullscreen"** you would say:
 
-"Alexa, turn on Kodi fullscreen"
+:speaking_head:  _"Alexa, turn on Kodi fullscreen"_
 
 There are 200 "Actions" you can use, [See the official Kodi Wiki for more info](http://kodi.wiki/view/JSON-RPC_API/v6#Input.Action)    
 
@@ -247,7 +247,7 @@ If you have multiple user profiles in Kodi you can turn them on or off
 
 Device Name **"Tina's Profile"**
 
-:speech_balloon: It is OK to include apostrophes in possessive (“Tinas’s” and “Mother's”) names
+:speech_balloon: - It is OK to include apostrophes in possessive (“Tinas’s” and “Mother's”) names
 
 **On Items**
 
@@ -259,9 +259,9 @@ To set it back to Master profile
 
 {"jsonrpc": "2.0","method": "Profiles.LoadProfile","params": {"profile": "Master User"},"id": 1}
 
-"Alexa, turn on Tina's Profile"
+:speaking_head:  _"Alexa, turn on Tina's Profile"_
 
-"Alexa, turn off Tina's Profile"
+:speaking_head:  _"Alexa, turn off Tina's Profile"_
 
 ----
 
@@ -271,17 +271,28 @@ Because ha-bridge uses the Smart Home Skill Kit it can feel a little awkward say
 
 There is an excellent Skill available that allows you to use commands like:
 
-* _"Alexa, ask Kodi to play a random episode of King of the Hill"_
-* _"Alexa, ask Kodi to pause"_
-* _"Alexa, ask Kodi to play the movie Spirited Away"_
-* _"Alexa, ask Kodi to skip this"_
-* _"Alexa, ask Kodi to play season 5 episode 7 of Bob's Burgers"_
-* _"Alexa, ask Kodi if there are any new shows to watch"_
-* _"Alexa, ask Kodi to play a random horror movie"_
-* _"Alexa, ask Kodi are there any new episodes of The Simpsons"_
+:speaking_head:  _"Alexa, ask Kodi to play a random episode of King of the Hill"_
+
+:speaking_head:  _"Alexa, ask Kodi to pause"_
+
+:speaking_head:  _"Alexa, ask Kodi to play the movie Spirited Away"_
+
+:speaking_head:  _"Alexa, ask Kodi to skip this"_
+
+:speaking_head:  _"Alexa, ask Kodi to play season 5 episode 7 of Bob's Burgers"_
+
+:speaking_head:  _"Alexa, ask Kodi if there are any new shows to watch"_
+
+:speaking_head:  _"Alexa, ask Kodi to play a random horror movie"_
+
+:speaking_head:  _"Alexa, ask Kodi are there any new episodes of The Simpsons"_
 
 and 70+ more
 
 [kodi-alexa on GitHub](https://github.com/m0ngr31/kodi-alexa)
 
 :warning: It is fairly complicated to setup requiring developer accounts on Amazon and an AWS account. Also it requires you to forward a port using your router exposing your local network. This is perfectly safe if you know what you are doing, which means you know that port forwarding is very risky, so have setup HTTPS for a secure connection to your local network, and are using a reverse proxy on a non standard secure port.
+
+
+
+
