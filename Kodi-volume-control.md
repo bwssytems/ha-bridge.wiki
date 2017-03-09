@@ -2,24 +2,21 @@
 
 <!-- toc -->
 
-- [Kodi volume control with ha-bridge](#kodi-volume-control-with-ha-bridge)
-  * [Kodi: Enable the web server and remote control](#kodi-enable-the-web-server-and-remote-control)
-  * [Controlling Kodi using a browser](#controlling-kodi-using-a-browser)
-  * [ha-bridge: Setting up the custom device](#ha-bridge-setting-up-the-custom-device)
-        * [Name](#name)
-        * [On Items](#on-items)
-        * [Dim Items](#dim-items)
-        * [Off Items](#off-items)
-        * [Add the new device](#add-the-new-device)
-  * [ha-bridge: test the device](#ha-bridge-test-the-device)
-  * [Examples of other devices you can setup](#examples-of-other-devices-you-can-setup)
-        * [toggle fullscreen](#toggle-fullscreen)
-        * [Switching user profiles](#switching-user-profiles)
-  * [The Kodi Alexa Custom Skill](#the-kodi-alexa-custom-skill)
+- [Kodi: Enable the web server and remote control](#kodi-enable-the-web-server-and-remote-control)
+- [Controlling Kodi using a browser](#controlling-kodi-using-a-browser)
+- [ha-bridge: Setting up the custom device](#ha-bridge-setting-up-the-custom-device)
+      - [Name](#name)
+      - [On Items](#on-items)
+      - [Dim Items](#dim-items)
+      - [Off Items](#off-items)
+      - [Add the new device](#add-the-new-device)
+- [ha-bridge: test the device](#ha-bridge-test-the-device)
+- [Examples of other devices you can setup](#examples-of-other-devices-you-can-setup)
+      - [toggle fullscreen](#toggle-fullscreen)
+      - [Switching user profiles](#switching-user-profiles)
+- [The Kodi Alexa Custom Skill](#the-kodi-alexa-custom-skill)
 
 <!-- tocstop -->
-
-# Kodi volume control with ha-bridge
 
 You can use dim commands to set the software volume level in Kodi using a percentage value.
 
@@ -288,7 +285,3 @@ and 70+ more
 [kodi-alexa on GitHub](https://github.com/m0ngr31/kodi-alexa)
 
 :warning: It is fairly complicated to setup requiring developer accounts on Amazon and an AWS account. Also it requires you to forward a port using your router exposing your local network. This is perfectly safe if you know what you are doing, which means you know that port forwarding is very risky, so have setup HTTPS for a secure connection to your local network, and are using a reverse proxy on a non standard secure port.
-
-
-
-
