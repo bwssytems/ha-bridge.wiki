@@ -17,13 +17,15 @@
 
 ## Overview
 
-You can use dim commands to set the software volume level in Kodi using a percentage value.
+Using ha-bridge we will add a device that allows us to set the software volume level with commands like:
 
 :speaking_head:  _"Alexa, set Kodi Sound to 50 percent”_
 
 :speaking_head:  _"Alexa, turn on Kodi Sound"_
 
 ----
+
+For those with no prior experience of HTTP requests:
 
 * [Kodi](https://kodi.tv/) (formerly XBMC) is a free and open-source media player software application available on most operating systems. Though it is assumed you already know what Kodi is and have installed it on a box within your local network.
 
@@ -32,6 +34,7 @@ You can use dim commands to set the software volume level in Kodi using a percen
 * [JSON-RPC](https://en.wikipedia.org/wiki/JSON-RPC) an interface to communicate with Kodi using JSON. Whilst this guide focuses on the volume control, you can use the same technique for many of the methods available. [See the official Kodi Wiki for more info](http://kodi.wiki/view/JSON-RPC_API/v6) 
 
 ----
+
 
 ## Kodi: Enable the web server and remote control
 
