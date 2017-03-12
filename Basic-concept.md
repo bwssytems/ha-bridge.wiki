@@ -38,15 +38,15 @@ and she does. Super!
 
 ### Alexa needs glasses
 
-Using ha-bridge are able to create software based **"fake Hue bulbs"** 
+Using ha-bridge you can create software based **"fake Hue bulbs"** 
 
-The **fake bulbs** are detected by the Echo and treated as if they were physical Hue bulbs.
+The **fake bulbs** get treated exactly the same as if they were physical Hue bulbs.
 
-And just like the physical Hue bulbs you can send three types of command to them.
+Like the physical Hue bulbs you can send three types of command to them.
 
 **ON**, **OFF** and **DIM**
 
-But they are not bulbs, they are switches that you can use for whatever you want
+Alexa might think they are bulbs, but to us they are virtual switches you can use for whatever you want
 
 ----
 
@@ -64,8 +64,8 @@ But they are not bulbs, they are switches that you can use for whatever you want
 * link with your smart home system
 * ..etc etc
 
-the possibilities are endless
+The possibilities are endless.
 
-**It doesn't matter what the fake device does, as far as the Echo is concerned it has just turned a bulb on.**
+** It doesn't matter what the fake bulb does. As far as Alexa is concerned she has just turned a light on. **
 
 This means you can create a voice controlled switch that can control anything (as long as you can do it with a computer)
