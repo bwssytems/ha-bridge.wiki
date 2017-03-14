@@ -99,6 +99,10 @@ String httpBody;
 String httpHeaders;
 String contentType;
 
+Delay is the time in milliseconds to wait until the execution of the next item in the multi commands.
+
+Count is how many times to repeat the current command item and the delay time is used in between the executions.
+
 For the type field, it should be one of these (it is the first value in the array):
 
 ```
@@ -117,14 +121,13 @@ public class DeviceMapTypes {
 	public final static String[] HAL_HOME = { "halHome", "HAL Home Status"};
 	public final static String[] HAL_THERMO_SET = { "halThermoSet", "HAL Thermostat"};
 	public final static String[] MQTT_MESSAGE = { "mqttMessage", "MQTT Message"};
-	public final static String[] EXEC_DEVICE_COMPAT = { "exec", "Execute Script/Program"};
 	public final static String[] CMD_DEVICE = { "cmdDevice", "Execute Command/Script/Program"};
 	public final static String[] HASS_DEVICE = { "hassDevice", "HomeAssistant Device"};
 	public final static String[] TCP_DEVICE = { "tcpDevice", "TCP Device"};
-	public final static String[] TCP_DEVICE_COMPAT = { "TCP", "TCP Device"};
 	public final static String[] UDP_DEVICE = { "udpDevice", "UDP Device"};
-	public final static String[] UDP_DEVICE_COMPAT = { "UDP", "UDP Device"};
 	public final static String[] HTTP_DEVICE = { "httpDevice", "HTTP Device"};
+	public final static String[] DOMOTICZ_DEVICE = { "domoticzDevice", "Domoticz Device"};
+	public final static String[] LIFX_DEVICE = { "lifxDevice", "LIFX Device"};
 }
 ```
 
