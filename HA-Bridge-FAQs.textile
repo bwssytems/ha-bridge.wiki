@@ -1,6 +1,6 @@
 h2. General FAQs
 * "Why did you build the Home Automation Bridge?":#why
-* "Explain the usage scenario of the ha-bridge?":#explainusage
+* "Explain to me what it does and how it is used?":#explainusage
 * "What does the ha-bridge integrate/work with?":#workswith
 * "What is the prefered method to auto-start the ha-bridge?":#autostart
 * "Does discovery of the ha-bridge by Alexa or Google Home require a physical device?":#device
@@ -23,45 +23,9 @@ h4. <a name="why">Q:</a> Why did you build the Home Automation Bridge?
 
 *A:* This bridge was built to help put the Internet of Things together.
 
-h4. <a name="explainusage">Q:</a> Explain the usage scenario of the ha-bridge?
+h4. <a name="explainusage">Q:</a> Explain to me what it does and how it is used?
 
-*A:* Here is the history and the scenario...
-
-**Typical Hue use**
-
-You purchase and install a Philips Hue Starter Kit (bridge and bulbs) in your home.
-
-Now you can turn the lights on and off with your phone, as well as the Hue Dimmer Switch stuck to your wall. Great!
-
-**Hue and Echo use**
-
-You then buy an Echo which out of the box can detect and control the same bulbs you already control with the app.
-
-This is built in to the Echo and you do not need to use the Hue Skill for basic control.
-
-You can say "Alexa, turn off the living room lights" and "Alexa, dim the living room lights to 40%" and she will. Super!
-
-----
-
-Ok, so we know the Echo can control Hue bulbs, what's the big deal?
-
-**ha-bridge gives you the ability to create software based "fake Hue bulbs"**
-
-These fake bulbs are seen by the Echo and treated as if they were physical Hue bulbs, and like physical Hue bulbs you can send ON, OFF and DIM commands to them
-
-ha-bridge allows you to set what you want it to do when the fake bulb receives each of the three commands (you can fire a script, make a http request, press a Harmony button etc, the possibilities are endless)
-
-e.g.
-
-* Receive ON command: do this thing
-* Receive OFF command: do this other different thing
-* Receive DIM command: do this other thing and send the value (number or percentage) as well 
-
-It doesn't matter what the fake device does, as far as the Echo is concerned it has just turned a bulb on. 
-
-This means you can create a voice controlled switch for pretty much anything as long as you can do it with a computer :)
-
-Can you see the attraction and power now? :)
+*A:* See the wiki page "Basic concept":https://github.com/bwssytems/ha-bridge/wiki/Basic-concept
 
 h4. <a name="workswith">Q:</a> What does the ha-bridge integrate/work with?
 
