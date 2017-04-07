@@ -6,4 +6,4 @@ Go to the [FAQs Page](https://github.com/bwssytems/ha-bridge/wiki/HA-Bridge-FAQs
 
 Go to the [Kodi Volume Control Tutorial](https://github.com/bwssytems/ha-bridge/wiki/Kodi-volume-control).
 
-Go to the [Security Configuration Explanation]()https://github.com/bwssytems/ha-bridge/wiki/Security-Configuration.
+Go to the [Security Configuration Explanation](https://github.com/bwssytems/ha-bridge/wiki/Security-Configuration).
