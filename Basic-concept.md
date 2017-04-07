@@ -56,7 +56,7 @@ Alexa might think they are bulbs, but to us they are virtual switches you can us
 * Receive OFF command: do this other different thing
 * Receive DIM command: do this other thing and send the value (number or percentage) as well
 
-**What it does is entirely up to you **
+**What it does is entirely up to you**
 
 * you can fire a script
 * make a http request
@@ -66,6 +66,6 @@ Alexa might think they are bulbs, but to us they are virtual switches you can us
 
 The possibilities are endless.
 
-** It doesn't matter what the fake bulb does. As far as Alexa is concerned she has just turned a light on. **
+**It doesn't matter what the fake bulb does. As far as Alexa is concerned she has just turned a light on.**
 
 This means you can create a voice controlled switch that can control anything (as long as you can do it with a computer)
