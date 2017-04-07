@@ -12,8 +12,10 @@ So, now we have that out of the way, let's discuss the settings.
 There are two arguments for security that can be used. One of which is very important if you decide to use username and passwords.
 ### -Dsecurity.key=`<Your Key To Encrypt Security Data>`
 This option is very important to set if you will be using username/passwords to secure the ha-bridge. The ha-bridge needs to encrypt the settings in the config file and to make sure they are secured specifically to you is to provide this key. Otherwise a default key is used and it is available in the code on github for the ha-bridge here, so not very secure in that sense. **It is very important provide this if you are using username/password.**
-###-Dexec.garden=`<The path to your scripts and program directory>`
+
+### -Dexec.garden=`<The path to your scripts and program directory>`
 This sets a directory of your choosing to have a walled area for what can be executed by the Exec Command type. This is a good feature to use if you use the capabilities of executing a script or program from the ha-bridge. The default is not set which allows any program or script to be called and anyone with access to the your system could create an exec command call and execute it from the api. This is will prevent any issues if your system gets hacked. 
+
 ## Security Dialog
 ### Security Dialog when _NO_ usernames are created
 ![First Time Security Dialog](http://bwssystems.com/images/SecurityDialogFirst.png)
