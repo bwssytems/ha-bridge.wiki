@@ -16,6 +16,7 @@ h2. General FAQs
 * "How does the new item entries work?":#entries
 * "How does the new filterIPs work?":#filter
 * "How do I use the new editing features to make a Multi-Command?":#multicmd
+* "Why doesn't Google Home find my ha-bridge and goes to the meethue.com website?":#googlehomeissue
 
 h3=. General
 
@@ -162,3 +163,7 @@ For Example:
 Voila!
 
 You can do this to an existing device by editing it and then going to another tab.
+
+h4. <a name="googlehomeissue">Q:</a> Why doesn't Google Home find my ha-bridge and goes to the meethue.com website?
+
+*A:* Google Home now seems to not support local connection to Philips Hue Hubs and requires that it connect to meethue.com. Since the ha-bridge only emulates the local APi, and is not associated with Philips, this method will not work. If you have an older Google Home application, this may still work. YMMV.
