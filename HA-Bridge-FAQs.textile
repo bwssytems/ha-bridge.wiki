@@ -82,7 +82,7 @@ h4. <a name="update">Q:</a> How do I update the ha-bridge jar file?
 # Then rename the existing ha-bridge.jar to something you'll remember or understand:
 <pre><code>$ mv ha-bridge.jar ha-bridge-ARCHIVE.jar</code></pre>
 # Download the release you wish to update to, (where {VERSION} is the version number):
-<pre><code>$ wget https://github.com/bwssytems/ha-bridge/releases/download/{VERSION}/ha-bridge-{VERSION}.jar</code></pre>
+<pre><code>$ wget https://github.com/bwssytems/ha-bridge/releases/download/v{VERSION}/ha-bridge-{VERSION}.jar</code></pre>
 # Now rename the downloaded file, (where {VERSION} is the version number):
 <pre><code>$ mv ha-bridge-{VERSION}.jar ha-bridge.jar</code></pre>
 # Lastly we need to restart the habridge service:
