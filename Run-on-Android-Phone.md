@@ -1,4 +1,4 @@
-This short tutorial will put the Linux basics on an Android Phone to run the ha-bridge.
+This short tutorial will put the Linux basics on an Android Phone to run the ha-bridge. This is another option if you have one sitting around instead of using a raspberry Pi.
 
 1) Root phone
 2) Install Linux deploy from play store.
