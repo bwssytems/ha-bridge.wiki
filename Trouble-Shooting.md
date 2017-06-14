@@ -14,6 +14,8 @@
 
 Thanks to @333ryan18 (https://community.home-assistant.io/u/333ryan18) I linked my Home to ha-brigde!
 
+Comments can be made on issue #626 https://github.com/bwssytems/ha-bridge/issues/626
+
 First of all, you need Android (or the older iOS app, but it's way easier to downgrade apps on Android), in my case I do not own a recent Android device, so I created a VirtualBox VM running RemixOS using osboxes excellent VMDK: http://www.osboxes.org/remix-os/
 
 VM settings:
