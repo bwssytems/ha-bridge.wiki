@@ -1,4 +1,4 @@
-h2. Trouble Shooting Help
+## Trouble Shooting Help
 * "Echo or Google Home does not discover my ha-bridge?":#nodiscover
 * "Workaround for linking Google Home to ha-brigde.":#homeworkaround
 
