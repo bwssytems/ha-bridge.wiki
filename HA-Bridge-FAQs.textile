@@ -17,6 +17,7 @@ h2. General FAQs
 * "How does the new filterIPs work?":#filter
 * "How do I use the new editing features to make a Multi-Command?":#multicmd
 * "Why doesn't Google Home find my ha-bridge and goes to the meethue.com website?":#googlehomeissue
+* "Will my FireTV stick/box control the ha-bridge?":#firetv
 
 h3=. General
 
@@ -167,3 +168,7 @@ You can do this to an existing device by editing it and then going to another ta
 h4. <a name="googlehomeissue">Q:</a> Why doesn't Google Home find my ha-bridge and goes to the meethue.com website?
 
 *A:* Google Home now seems to not support local connection to Philips Hue Hubs and requires that it connect to meethue.com. Since the ha-bridge only emulates the local APi, and is not associated with Philips, this method will not work. If you have an older Google Home application, this may still work. YMMV.
+
+h4. <a name="firetv">Q:</a> Will my FireTV stick/box control the ha-bridge?
+
+*A:* No. The FireTV requires an actual Echo or Echo Dot to be present for Home Automation control.
