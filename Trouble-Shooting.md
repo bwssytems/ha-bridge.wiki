@@ -1,6 +1,6 @@
 ## Trouble Shooting Help
 * [Echo or Google Home does not discover my ha-bridge?](#nodiscover)
-* [Workaround for linking Google Home to ha-brigde.])(#homeworkaround)
+* [Workaround for linking Google Home to ha-brigde.](#homeworkaround)
 
 ### <a name="nodiscover">Q:</a> Echo or Google Home does not discover my ha-bridge?
 
