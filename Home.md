@@ -8,4 +8,6 @@ Go to the [Kodi Volume Control Tutorial](https://github.com/bwssytems/ha-bridge/
 
 Go to the [Security Configuration Explanation](https://github.com/bwssytems/ha-bridge/wiki/Security-Configuration).
 
+Go to the [Linux on Android Phone](https://github.com/bwssytems/ha-bridge/wiki/Linux-Android-Phone).
+
 Go to the [Trouble Shooting](https://github.com/bwssytems/ha-bridge/wiki/Trouble-Shooting).
