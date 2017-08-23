@@ -7,6 +7,20 @@
 *A:* There are a few items to consider here.
 * The first is that the main IP Address of your machine is not the one selected by the ha-bridge or that the one you entered for the `UPNP IP Address` is not the machine's main IP. Set the `UPNP IP Address` int the bridge control tab to the main IP of the machine.
 * The second issue, is that you have selected a different port than 80. Most apps that try to discover the ha-bridge are expecting it to be on port 80.
+* A third issue, is that UPNP is disabled on your router or IGMP Snooping is enabled.
+
+> https://en.wikipedia.org/w/index.php?title=Universal_Plug_and_Play#IGMP_snooping_and_reliability
+>
+> UPnP is often the only significant multicast application in use in digital
+> home networks; therefore, multicast network misconfiguration or other
+> deficiencies can appear as UPnP issues rather than underlying network
+> issues.
+>
+> If IGMP snooping is enabled on a switch, or more commonly a wireless
+> router/switch, it will interfere with UPnP/DLNA device discovery (SSDP) if
+> incorrectly or incompletely configured (e.g. without an active querier or
+> IGMP proxy), making UPnP appear unreliable.
+
 * The next thing you can do is turn on `Trace UPNP Calls` in the bridge control tab. This will put out debugging information of the discovery process from the ha-bridge's point of view. Look at the IP addresses calling the bridge to see if the correct unit is finding the bridge. This is a big tool to help you figure out any issues.
 
 ### <a name="homeworkaround">Q:</a> Workaround for linking Google Home to ha-bridge
