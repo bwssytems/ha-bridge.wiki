@@ -59,7 +59,7 @@ h4. <a name="response">Q:</a> Can I get Alexa to respond with information, like 
 
 h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party apps that work with Philips HUE?
 
-*A:* YES, the ha-bridge can be discovered and used by most official and third party apps that work with Philips HUE. Note that if automatic discovery of the ha-bridge by the app fails, you may need to use manual IP entry in the app. This is rarely necessary, as most if not all apps will auto discover the ha-bridge.
+*A:* YES, the ha-bridge can be discovered and used by most official and third party apps that work with Philips HUE. Note that if automatic discovery of the ha-bridge by the app fails, you may need to use manual IP entry in the app. This is rarely necessary, as most if not all apps will auto discover the ha-bridge.  Most of the official and third party apps require to the HA-Bridge to be running on port 80 for discovery.
 
 h4. <a name="HUEReleaseVersion">Q:</a> The HUE app says I need to update the firmware version, how do I do that?
 
