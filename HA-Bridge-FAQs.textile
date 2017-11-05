@@ -39,7 +39,7 @@ h4. <a name="autostart">Q:</a> What is the prefered method to auto-start the ha-
 
 h4. <a name="device">Q:</a> Does discovery of the ha-bridge by Alexa or Google Home require a physical device?
 
-*A:* The ha-bridge requires a physical Amazon Echo, Dot, Tap or Google Home device and does not work with prototype devices built using the Alexa Voice Service e.g. Amazon's Alexa AVS Sample App and Sam Machin's AlexaPi. The AVS version does not have any capability for HUE Bridge discovery!
+*A:* The ha-bridge requires a physical Amazon Echo (Gen1 or 2), Echo Plus, Dot (Gen 1 or 2), Tap, Show, Spot or Google Home or Mini device and does not work with prototype devices built using the Alexa Voice Service e.g. Amazon's Alexa AVS Sample App and Sam Machin's AlexaPi. The AVS version does not have any capability for HUE Bridge discovery!
 
 h4. <a name="HUEcontrol">Q:</a> Can I control Philips HUE bulbs directly with the ha-bridge?
 
