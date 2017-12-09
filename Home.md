@@ -2,6 +2,8 @@ Welcome to the ha-bridge wiki!
 
 Go to the [Basic Concepts Page](https://github.com/bwssytems/ha-bridge/wiki/Basic-concept)
 
+Go to the [Guides Page](https://github.com/bwssytems/ha-bridge/wiki/Guides)
+
 Go to the [FAQs Page](https://github.com/bwssytems/ha-bridge/wiki/HA-Bridge-FAQs).
 
 Go to the [Kodi Volume Control Tutorial](https://github.com/bwssytems/ha-bridge/wiki/Kodi-volume-control).
