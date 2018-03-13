@@ -18,7 +18,6 @@ h2. General FAQs
 * "How do I use the new editing features to make a Multi-Command?":#multicmd
 * "Why doesn't Google Home find my ha-bridge and goes to the meethue.com website?":#googlehomeissue
 * "Will my FireTV stick/box control the ha-bridge?":#firetv
-* "My Echo Show does not find the ha-bridge?":#echoshow
 * "My Echo 2nd Gen does not find the ha-bridge?":#echo2ndgen
 
 
@@ -176,10 +175,6 @@ h4. <a name="firetv">Q:</a> Will my FireTV stick/box control the ha-bridge?
 
 *A:* No. The FireTV requires an actual Echo or Echo Dot to be present for Home Automation control.
 
-h4. <a name="echoshow">Q:</a> My Echo Show does not find the ha-bridge?
-
-*A:* The Echo Show does not have any code in it that would allow it to find an ha-bridge on the local network. It will only use skills that are cloud based.
-
 h4. <a name="echo2ndgen">Q:</a> My Echo 2nd Gen does not find the ha-bridge?
 
-*A:* The Echo 2nd Gen currently has issues finding the ha-bridge. It starts it's local discovery but does not finish the complete process and reports that it does not find any devices. This is being looked into.
+*A:* The Echo 2nd Gen sometimes has issues finding the ha-bridge. Please look here at the trouble shooting wiki page https://github.com/bwssytems/ha-bridge/wiki/Trouble-Shooting#nodiscover
