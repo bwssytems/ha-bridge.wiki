@@ -177,4 +177,4 @@ h4. <a name="firetv">Q:</a> Will my FireTV stick/box control the ha-bridge?
 
 h4. <a name="echo2ndgen">Q:</a> My Echo 2nd Gen does not find the ha-bridge?
 
-*A:* The Echo 2nd Gen sometimes has issues finding the ha-bridge. Please look here at the trouble shooting wiki page [Trouble Shooting](https://github.com/bwssytems/ha-bridge/wiki/Trouble-Shooting)
+*A:* The Echo 2nd Gen sometimes has issues finding the ha-bridge. Please look here at the trouble shooting wiki page "Trouble Shooting":Trouble-Shooting#nodiscover
