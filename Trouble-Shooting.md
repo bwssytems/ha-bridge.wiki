@@ -8,6 +8,17 @@
 * The first is that the main IP Address of your machine is not the one selected by the ha-bridge or that the one you entered for the `UPNP IP Address` is not the machine's main IP. Set the `UPNP IP Address` int the bridge control tab to the main IP of the machine.
 * The second issue, is that you have selected a different port than 80. Most apps that try to discover the ha-bridge are expecting it to be on port 80.
 * A third issue, is that UPNP is disabled on your router or IGMP Snooping is enabled.
+* IF you have a 2nd Gen Echo, it may be a little touchy, try this:
+```
+Make sure you have enabled the 'Use Link Button' in the ha-bridge security settings!
+
+1) start discover on Alexa
+2) press the link button on the ha-bridge 'Bridge Devices' tab
+3) most likely this discover will not find anything
+4) start discover on Alexa again
+5) press the link button on the ha-bridge 'Bridge Devices' tab
+6) after Alexa finishes, you should see your devices or new devices added
+```
 
 > https://en.wikipedia.org/w/index.php?title=Universal_Plug_and_Play#IGMP_snooping_and_reliability
 >
