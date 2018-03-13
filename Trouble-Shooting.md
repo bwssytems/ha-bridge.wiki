@@ -1,8 +1,8 @@
 ## Trouble Shooting Help
-* [Echo or Google Home does not discover my ha-bridge?](#nodiscover)
+* [Echo does not discover my ha-bridge?](#nodiscover)
 * [Workaround for linking Google Home to ha-brigde.](#homeworkaround)
 
-### <a name="nodiscover">Q:</a> Echo or Google Home does not discover my ha-bridge?
+### <a name="nodiscover">Q:</a> Echo does not discover my ha-bridge?
 
 *A:* There are a few items to consider here.
 * The first is that the main IP Address of your machine is not the one selected by the ha-bridge or that the one you entered for the `UPNP IP Address` is not the machine's main IP. Set the `UPNP IP Address` int the bridge control tab to the main IP of the machine.
