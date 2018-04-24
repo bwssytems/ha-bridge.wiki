@@ -23,6 +23,8 @@
 
 * The next thing you can do is turn on `Trace UPNP Calls` in the bridge control tab. This will put out debugging information of the discovery process from the ha-bridge's point of view. Look at the IP addresses calling the bridge to see if the correct unit is finding the bridge. This is a big tool to help you figure out any issues.
 
+* You may need to change the ```UPNP Send Delay``` in the Bridge Control tab to be a shorter or longer value. The default is 650. You can try 250 or 1000 and see what works best for your system. 
+
 * If you have a 2nd Gen Echo, it may be a little touchy, try this:
 ```
 Make sure you have enabled the 'Use Link Button' in the ha-bridge security settings!
