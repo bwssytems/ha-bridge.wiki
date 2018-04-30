@@ -1,0 +1,7 @@
+hi guys have been working for a while now to us ha-bridge with easy bulbs or mi lights depends on where u buy them 
+anyway have ha bridge working now with alexa had a problem with the UPNP IP Address address this caused alexa not to find ha bridge ..but restarted and this time it found the proper ip not the 1 i had been putting in .. 192.168.1.3 this is the ip for the bridge so no wonder ha bridge could not find it ..now i know it the ip of my computer that goes there life is much better ..also that if my easybulb bridge is reset the ip will change ..so better to have a static ip for that .
+any way now that i can turn all my light on and off with alexa as long as i have the ha bridge server running its great 
+..but we also have the option to dim the lights or change color its this part i am stuck on 
+i can make a new device or bridge and make the lights come on to any of the colors ..but can't get the dim or color change to work itself ..it will just open up a slider and asking to set dim or color but then does nothing 
+so do any of you out there now how to work this or have the hex commands i need to put in here thanks in advance 
+i am running ha bridge in windows 10 ..just waiting on a broadlink rm pro to see if it can learn the rf codes if it does will not even need ha bridge to be running all this time ![](https://www.dropbox.com/s/hkhlqdhn6hdj5bo/nbbkjhb.JPG?dl=0)
