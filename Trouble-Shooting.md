@@ -23,6 +23,8 @@
 
 * The next thing you can do is turn on `Trace UPNP Calls` in the bridge control tab. This will put out debugging information of the discovery process from the ha-bridge's point of view. Look at the IP addresses calling the bridge to see if the correct unit is finding the bridge. This is a big tool to help you figure out any issues.
 
+* Your log file to review will be in the directory you started the ha-bridge if using command line or if you used system utilities to start the ha-bridge, the output will be in the system log on your machine, i.e: If your are on linux, it most likely will be part if /var/log/syslog.
+
 * You may need to change the ```UPNP Send Delay``` in the Bridge Control tab to be a shorter or longer value. The default is 650. You can try 250 or 1000 and see what works best for your system. 
 
 * If you have a 2nd Gen Echo, it may be a little touchy, try this:
