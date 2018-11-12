@@ -4,14 +4,14 @@ h2. General FAQs
 * "What does the ha-bridge integrate/work with?":#workswith
 * "What is the prefered method to auto-start the ha-bridge?":#autostart
 * "Does discovery of the ha-bridge by Alexa or Google Home require a physical device?":#device
-* "Can I control Philips HUE bulbs directly with the ha-bridge?":#HUEcontrol
+* "Can I control Philips HUE bulbs directly with the ha-bridge?":#huecontrol
 * "Can voice commands other than: ON, OFF and DIM/BRIGHT be used?":#commands
 * "Can I change Alexa's reply from 'OK' to something else?":#reply
 * "Can I get Alexa to respond with information, like temperature or device state?":#response
 * "Can I use the ha-bridge with official and third party apps that work with Philips HUE?":#apps
-* "The HUE app says I need to update the firmware version, how do I do that?":#HUEReleaseVersion
-* "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#HUEv2rooms
-* "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#Hb_Hk
+* "The HUE app says I need to update the firmware version, how do I do that?":#huereleaseversion
+* "How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?":#huev2rooms
+* "Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?":#hb_hk
 * "How do I update the ha-bridge jar file?":#update
 * "How does the new item entries work?":#entries
 * "How does the new filterIPs work?":#filter
@@ -43,7 +43,7 @@ h4. <a name="device">Q:</a> Does discovery of the ha-bridge by Alexa or Google H
 
 *A:* The ha-bridge requires a physical Amazon Echo (Gen1 or 2), Echo Plus, Dot (Gen 1 or 2), Tap, Show, Spot or Google Home or Mini device and does not work with prototype devices built using the Alexa Voice Service e.g. Amazon's Alexa AVS Sample App and Sam Machin's AlexaPi. The AVS version does not have any capability for HUE Bridge discovery!
 
-h4. <a name="HUEcontrol">Q:</a> Can I control Philips HUE bulbs directly with the ha-bridge?
+h4. <a name="huecontrol">Q:</a> Can I control Philips HUE bulbs directly with the ha-bridge?
 
 *A:* The ha-bridge software does not control Philips HUE devices directly. A physical Philips HUE Hub is required for that, by which the ha-bridge can then proxy all of your real HUE bridges behind this bridge.
 
@@ -63,15 +63,15 @@ h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party 
 
 *A:* YES, the ha-bridge can be discovered and used by most official and third party apps that work with Philips HUE. Note that if automatic discovery of the ha-bridge by the app fails, you may need to use manual IP entry in the app. This is rarely necessary, as most if not all apps will auto discover the ha-bridge.  Most of the official and third party apps require to the HA-Bridge to be running on port 80 for discovery.
 
-h4. <a name="HUEReleaseVersion">Q:</a> The HUE app says I need to update the firmware version, how do I do that?
+h4. <a name="huereleaseversion">Q:</a> The HUE app says I need to update the firmware version, how do I do that?
 
 *A:* The ha-bridge version >= 4.0.0 Bridge Control page has an Emulate HUE Hub Version input. Check "Philips release notes webpage":http://www2.meethue.com/en-us/release-notes/bridge/ for the latest firmware version.
 
-h4. <a name="HUEv2rooms">Q:</a> How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?
+h4. <a name="huev2rooms">Q:</a> How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?
 
 *A:* The ha-bridge only emulates the Philips HUE bridge functionality, not the memory at this time. You can configure one device on the ha-bridge using the the "Multiple Call Construct":../../#multiple-call-construct to replicate rooms.
 
-h4. <a name="Hb_Hk">Q:</a> Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?
+h4. <a name="hb_hk">Q:</a> Can I use Homebridge and/or Apple HomeKit devices with the ha-bridge?
 
 *A:* Not yet, however connectivity between Homebridge and/or Apple HomeKit has been requested a few times. We are currently looking at "how Homebridge automatically finds the udp and/or tcp commands":../../issues/366 and configures for the user.
 
