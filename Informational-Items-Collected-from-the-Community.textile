@@ -8,6 +8,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Alexa Room Support":#roomsupport
 * "Windows install - won't create /data or habridge.config files":#windowsinstall
 * "Map HAbridge actions to Harmony remote buttons":#mapharmony
+* "How to Create Vera Scenes?":#verascenes
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -45,6 +46,7 @@ The requested route [/api/51eac991c7e54de7971ce1229ac660a3/scenes/1/lightstates/
 *A:* That method is not supported in the ha-bridge and was not intended to be. I do not emulate the full api, only what needs to be handled for alexa. You can ignore it as is just an informational output message. "Reference #1010":https://github.com/bwssytems/ha-bridge/issues/1010
 
 h4. <a name="socketsaslights">Q:</a> Alexa detects sockets as lights
+How to Create Vera Scenes?":#verascenes
 
 One small niggle - I have several domoticz sockets setup in HA Bridge, but Alexa detects these as lights and you can't change that from the Alexa app.
 
@@ -90,3 +92,9 @@ Is there any way to get a Harmony hub to recognize HA bridge as an AV device rat
 I have working HTTP commands setup in the HA bridge, but since the hub sees HA as a Hue, the only remote buttons I can map them to are the home control buttons. I want to be able map my HA actions to any button on the remote.
 
 *A:* No, since ha-bridge emulates a Philips Hue it will be an HA device. "Reference #969":https://github.com/bwssytems/ha-bridge/issues/969
+
+h4. <a name="verascenes">Q:</a> How to Create Vera Scenes?
+
+Is there a guide on making Vera Scenes available to Alexa? I thought i'd successfully created a couple only to find that Alexa sees them as devices, not scenes.
+
+*A:* Update: setting "No State (Do not update state for device)" to "true" does indeed solve the problem and cause Scene's to work properly when the "device" is included in an Alexa Routine. "Reference #962":https://github.com/bwssytems/ha-bridge/issues/962
