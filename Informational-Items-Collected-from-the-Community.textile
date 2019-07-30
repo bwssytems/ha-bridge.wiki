@@ -16,7 +16,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "First action takes some time to actually trigger":#firstaction
 * "UDP Command Orvibi S20 Smart Plug":#udporvibi
 * "Google Home changed to account.meethue.com with logins":#googlehomegone
-* "Curl -k equivalent ":#curlequiv
+* "Curl -k equivalent":#curlequiv
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
