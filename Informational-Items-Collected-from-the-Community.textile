@@ -6,6 +6,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Mapping Spark for Accept: @[*/*]@":#mappingspark
 * "Alexa detects sockets as lights":#socketsaslights
 * "Alexa Room Support":#roomsupport
+* "Windows install - won't create /data or habridge.config files":#windowsinstall
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -72,3 +73,11 @@ Is there any way to do this - or approximate it with ha-bridge?
 
 *A:* The ha-bridge does not support the hue scenes which would work for the rooms. Alexa does have a grouping function to group devices it knows about and map it to a name. The other item is to create an ha-bridge device that turns on the groups of lights using the multi command feature. "Reference #989":https://github.com/bwssytems/ha-bridge/issues/989
 
+h4. <a name="windowsinstall">Q:</a> Windows install - won't create /data or habridge.config files
+
+I got it working well with X10 commander (for my X10 lights) however it won't save my settings/devices because Ha Bridge) on Windows doesnt appear to create the device and config files. the install didn't create blank ones either - so I assume they are created on first run. Bridge control has paths (unix format) that I can't update because they don't save.
+
+*A:* Windows 10 64 bit has extra security (Read/write permissions) implemented for programs running from Program Files (x86). in fact Microsoft is starting to implement that for all 64 bit versions and I suspect 32 bit versions may follow.
+
+This stops programs from editing (creating) files in Program files (x86)
+The fix for this is to either run HA-Bridge as administrator or move it out of that folder, logging on Windows as an administrator won't help. "Reference #971":https://github.com/bwssytems/ha-bridge/issues/971
