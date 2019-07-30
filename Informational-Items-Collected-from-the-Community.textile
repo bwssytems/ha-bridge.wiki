@@ -1,7 +1,6 @@
 h1. The list here comprises informational help that is gathered from the community of ha-bridge users
 
-* "Parameter 'upnpstrict' in configuration file?":#upnpstrict
-* 
+* "Parameter 'upnpstrict' in configuration file?":#upnpstrict 
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
