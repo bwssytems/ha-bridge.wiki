@@ -14,6 +14,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Vera closing down port 3480":#closingport
 * "Which echo models can find HA Bridge?":#echomodels
 * "First action takes some time to actually trigger":#firstaction
+* "SmartThings intergation the Google Cure?":#googlecure
 * "UDP Command Orvibi S20 Smart Plug":#udporvibi
 * "Google Home changed to account.meethue.com with logins":#googlehomegone
 * "Curl -k equivalent":#curlequiv
@@ -167,6 +168,17 @@ What i noticed though is that the first action that is performed after a period 
 Is there a (configurable) sleep timer that i am not aware off? As far as i can see my Synology is in active mode and configured to go to sleep after 4 hours of inactivity.
 
 *A:* So, you are hitting memory cache issues on your Synology. Since these machines do not have alot of memory, anything that is not needed gets swapped out. When the bridge is called, it takes some time to swap it back in at the OS level. Either run less programs on the synology, or switch to a raspberry pi for running the bridge. "Reference #888":https://github.com/bwssytems/ha-bridge/issues/888
+
+h4. <a name="googlecure">Q:</a> SmartThings intergation the Google Cure?
+
+I've been playing with the Samsung SmartThings developers console and there are lots of samples for different devices.
+http://developer.smartthings.com/
+It would be cool if HA-Bridge could utilize this cloud based tool! Devices created in it show up in its app as well as its Alexa and Google skills.
+This would allow HA-Bridge to again work with Google home.
+Since I picked up a google mini prior to Christmas I managed to get control of my X10 devices with it using this cloud based tool and response time is very quick.
+It allows things from GitHub to be pulled in so creating and publishing a device handler may be all that is needed.
+
+*A:* I believe the answer here is that using another Home Automation system that is Google Home capable and also can detect Philips Hue bridges (which would detect an ha-bridge) is the solution. "Reference #876":https://github.com/bwssytems/ha-bridge/issues/876
 
 h4. <a name="udporvibi">Q:</a> UDP Command Orvibi S20 Smart Plug
 
