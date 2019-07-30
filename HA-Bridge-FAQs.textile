@@ -181,4 +181,4 @@ h4. <a name="echo2ndgen">Q:</a> My Echo 2nd Gen does not find the ha-bridge?
 
 h4. <a name="java9tweak">Q:</a> Ha-bridge errors when running with Java9?
 
-*A:* You have to add `--add-modules java.xml.bind` to invoke the ha-bridge using Java9.
+*A:* This is only if you are running versions prior to v5.2.2 as the dependency has been removed. You have to add `--add-modules java.xml.bind` to invoke the ha-bridge using Java9.
