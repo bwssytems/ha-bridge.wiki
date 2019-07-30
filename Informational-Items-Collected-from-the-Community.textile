@@ -15,6 +15,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Which echo models can find HA Bridge?":#echomodels
 * "First action takes some time to actually trigger":#firstaction
 * "UDP Command Orvibi S20 Smart Plug":#udporvibi
+* "Google Home changed to account.meethue.com with logins":#googlehomegone
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -184,3 +185,10 @@ My 'off' command:
 Replace **S20 MAC** with the mac address of your S20 in hex and the same in revers order for **REVERSE S20 MAC**.
 
 "Reference #828":https://github.com/bwssytems/ha-bridge/issues/828
+
+h4. <a name="googlehomegone">Q:</a> Google Home changed to account.meethue.com with logins
+
+Today all my devices was gone in Google home app so I had to connect to Philips Hue but now I'm directed to account.meethue.com to login. This page does only recognize the orignial hardware and not ha-bridge.
+Also tried to change Emulate Hue Hub Version to 1709131301
+
+*A:* Unfortunately, until Google changes the app api to not use cloud type services only, this will not be possible. They have taken away the ability to use local control from the Home. "Reference #764":https://github.com/bwssytems/ha-bridge/issues/764
