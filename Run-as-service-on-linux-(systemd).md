@@ -39,4 +39,4 @@ WantedBy=multi-user.target
 
 5. Check the status of your service
 
-`systemctl status habridge`
+`sudo systemctl status habridge`
