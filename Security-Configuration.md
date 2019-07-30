@@ -21,7 +21,6 @@ This sets a directory of your choosing to have a walled area for what can be exe
 ![First Time Security Dialog](http://bwssystems.com/images/SecurityDialogFirst.png)
 ### Security Dialog when usernames are created
 ![Security Dialog](http://bwssystems.com/images/SecurityDialog.png)
-
 1) `Use HTTPS` - selection will require you to generate a java keytool keystore file for the ha-bridge to use. This will require the path to the keyfile and the password that was used to secure the keyfile. There are mulitple ways to add the key file. The basic way is to generate a self signed keystore using keytool as follows:
 
 Step 1. Open the command console
