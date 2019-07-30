@@ -11,6 +11,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "How to Create Vera Scenes?":#verascenes
 * "Run two commands with one HA Bridge Device (Yamaha AV)":#yamahatwo
 * "Upcoming Vera api changes":#veraapi
+* "Vera closing down port 3480":#closingport
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -139,3 +140,11 @@ Must be rewritten to look like this:
 http://VERA_IP/port_3480/data_request?id=SOME_VALUE
 
 *A:* Someone did put out a notice here for the vera port in #913, but this looks as if is just changing how to format the url and it will go to the normal port 80 destination. "Reference #924":https://github.com/bwssytems/ha-bridge/issues/924
+
+h4. <a name="closingport">Q:</a> Vera closing down port 3480
+
+I just saw an announcement on Vera forum notifying developers about closing a bunch of ports for security enhancement. http://forum.micasaverde.com/index.php/topic,56959.0.html
+
+I just tried calling http://{veraip}/port_3480/{command}. It returns a job id. And HA-Bridge thinks the request failed as the response was not expected. Any plan to fix this preemptively or cross our fingers hoping Vera will allow an option to turn on the port?
+
+*A:* So this will not disallow the usage of the commands, it will be just the format of the command and it will go to the standard http port (80). The commands will need to change in your ha-bridge config when you upgrade to the new version. Also more info in #924. "Reference #913":https://github.com/bwssytems/ha-bridge/issues/913
