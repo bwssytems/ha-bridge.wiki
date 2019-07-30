@@ -12,6 +12,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Run two commands with one HA Bridge Device (Yamaha AV)":#yamahatwo
 * "Upcoming Vera api changes":#veraapi
 * "Vera closing down port 3480":#closingport
+* "Which echo models can find HA Bridge?":#echomodels
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -148,3 +149,7 @@ I just saw an announcement on Vera forum notifying developers about closing a bu
 I just tried calling http://{veraip}/port_3480/{command}. It returns a job id. And HA-Bridge thinks the request failed as the response was not expected. Any plan to fix this preemptively or cross our fingers hoping Vera will allow an option to turn on the port?
 
 *A:* So this will not disallow the usage of the commands, it will be just the format of the command and it will go to the standard http port (80). The commands will need to change in your ha-bridge config when you upgrade to the new version. Also more info in #924. "Reference #913":https://github.com/bwssytems/ha-bridge/issues/913
+
+h4. <a name="echomodels">Q:</a> Which echo models can find HA Bridge?
+
+*A:* It seems all Echo's except for the software develpment ones will find the ha-bridge. See the reference for other information. "Reference #890":https://github.com/bwssytems/ha-bridge/issues/890
