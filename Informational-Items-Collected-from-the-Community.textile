@@ -97,4 +97,10 @@ h4. <a name="verascenes">Q:</a> How to Create Vera Scenes?
 
 Is there a guide on making Vera Scenes available to Alexa? I thought i'd successfully created a couple only to find that Alexa sees them as devices, not scenes.
 
-*A:* Update: setting "No State (Do not update state for device)" to "true" does indeed solve the problem and cause Scene's to work properly when the "device" is included in an Alexa Routine. "Reference #962":https://github.com/bwssytems/ha-bridge/issues/962
+So the reason this is a problem is, Alexa thinks my "scenes" act like an on/off toggle switch when in fact scenes are more like a momentary switch merely trigger other actions.
+
+I want to use my Vera Scenes inside Alexa Routines to enhance WAF, but if the routine only knows to turn on a "vera scene" it'll only work once.
+
+eg I have a Routine called "Bedtime" which equals this Vera Scene = Turn off lounge lights, rumpus room lights, set Downstairs nest to 16c, turn on Main bedroom Lamps.
+
+*A:* Setting "No State (Do not update state for device)" to "true" does indeed solve the problem and cause Scene's to work properly when the "device" is included in an Alexa Routine. "Reference #962":https://github.com/bwssytems/ha-bridge/issues/962
