@@ -3,6 +3,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Parameter 'upnpstrict' in configuration file?":#upnpstrict
 * "Echo Plus ZigBee Hub":#zigbeehub
 * "Alexa Duplication and recalling forgotten devices":#alexadup
+* "Mapping Spark for Accept: [*/*]":#mappingspark
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -12,7 +13,9 @@ h4. <a name="zigbeehub">Q:</a> Is there a SIMPLE way to control these ZigBee dev
 
 *A:* No, there is no API on the Echo Plus ZigBee Hub to access from the ha-bridge. Here is a link to the request to include it in amazon https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/36349165-locally-control-zigbee-devices-connected-to-my-ech. "Reference #1030":https://github.com/bwssytems/ha-bridge/issues/1030
 
-h4. <a name="alexadup">Q:</a> Has anybody had a situation like mine. I have ha-bridge running on a raspberry pi 3+. The ha-bridge interface to the X10 modules (via Mochad) works great from the ha-bridge web interface.
+h4. <a name="alexadup">Q:</a> Alexa Duplication and recalling forgotten devices
+
+Has anybody had a situation like mine. I have ha-bridge running on a raspberry pi 3+. The ha-bridge interface to the X10 modules (via Mochad) works great from the ha-bridge web interface.
 
 The problem arises when I attempt to discover - I start with the Alexa Smart Homes where I forget all devices. I refresh the Alexa page to confirm there are no devices identified.
 
@@ -27,3 +30,12 @@ Do anybody have any suggestions as to why it duplicates and also why historical 
 
 *A:* Different versions of the echo may return different types to the amazon cloud. Where one light will have 
  a description as "Royal Philips Electronics smart device" The other duplicate name will have "Dimmable Light as its description. This is an issue with the Echo's and nto the ha-bridge. "Reference #1027":https://github.com/bwssytems/ha-bridge/issues/1027
+
+h4. <a name="mappingspark">Q:</a> Mapping Spark for Accept: [*/*]
+
+Once opening the hue app and creating a room i get the following error:
+```
+The requested route [/api/51eac991c7e54de7971ce1229ac660a3/scenes/1/lightstates/1] has not been mapped in Spark for Accept: [*/*]
+```
+
+*A:* That method is not supported in the ha-bridge and was not intended to be. I do not emulate the full api, only what needs to be handled for alexa. You can ignore it as is just an informational output message. "Reference #1010":https://github.com/bwssytems/ha-bridge/issues/1010
