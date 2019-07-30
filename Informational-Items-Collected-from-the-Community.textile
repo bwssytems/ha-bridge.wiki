@@ -17,6 +17,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "UDP Command Orvibi S20 Smart Plug":#udporvibi
 * "Google Home changed to account.meethue.com with logins":#googlehomegone
 * "Curl -k equivalent":#curlequiv
+* "Amazon Echo Round Robin execution - New Filter IP feature not working correctly.":#roundrobin
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -201,3 +202,13 @@ s there any way to do a curl -k equivalent with the bridge devices to provide an
 If I don't use the -k I get: "Error on calling url to change device state: https://192.168..."
 
 *A:* An alternative is to use the command type for ha-bridge and call curl itself. "Reference #655":https://github.com/bwssytems/ha-bridge/issues/655
+
+h4. <a name="roundrobin">Q:</a> Amazon Echo Round Robin execution - New Filter IP feature not working correctly.
+
+I have 1 Echo and 4 Dots in the house. I have a single voice command that is running 5 separate actions based upon the IP address of the device (Echo or Dot) that requested it, however, it is sporadic at best, and more often than not, the device in one room is running the action that is assigned to the IP address of a device in another room. Maybe 1 out of 10 times does a device run the correct action assigned to its IP Address.
+
+Just so nobody asks, all the Devices are updated to the latest firmware and are working correctly with the Alexa feature that determines which device you are speaking to based on which one you are closest to. This is happening with devices on separate sides of the house, which are out of earshot as well, so that is not an issue.
+
+We always forget to mention this when we are having problems, but I have to say how grateful I am for all the work you have done. Both of my homes are fully automated, with the combination of Home Assistant, NodeRed and HA-Bridge. Without any of these, I would not have been able to accomplish what I wanted to do. It is an integral part of my setup, and I could not imagine living without HA-Bridge!!!
+
+*A:* Unfortunately, if you read some of the comments on this impl, amazon has chosen a path where this does not work. Amazon utilizes all of your echoes to execute the command. So, echo 1 listens to you and executes your command by round robin selection of all your echoes and will pick the next one, such as 2, the next goes to 3 and so on until it comes back around to 1 and starts over again. This has been brought up to amazon. "Reference #386":https://github.com/bwssytems/ha-bridge/issues/386
