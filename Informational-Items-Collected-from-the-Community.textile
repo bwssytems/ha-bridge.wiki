@@ -10,6 +10,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Map HAbridge actions to Harmony remote buttons":#mapharmony
 * "How to Create Vera Scenes?":#verascenes
 * "Run two commands with one HA Bridge Device (Yamaha AV)":#yamahatwo
+* "Upcoming Vera api changes":#veraapi
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -117,3 +118,24 @@ https://www.heimkino-praxis.com/yamaha-netzwerk-steuerung/
 https://www.andreas-edler.de/blog/2017/01/yamaha-av-receiver-mit-amazon-echo-steuern/
 
 "Reference #930":https://github.com/bwssytems/ha-bridge/issues/930
+
+h4. <a name="veraapi">Q:</a> Upcoming Vera api changes
+
+Are you aware of up coming Vera api changes ?
+
+http://forum.micasaverde.com/index.php/topic,56959.0.html
+
+They are closing some port numbers and changing the way the URLs should be formatted.
+
+Solution
+This issue can't be fully fixed by the plugin developers, however, it's necessary that all the data_requests are made on port_3480, and NOT directly on port 3480, or on port 49451, or on port_49451.
+
+So, any request that looks like this:
+http://VERA_IP:3480/data_request?id=SOME_VALUE
+http://VERA_IP:49451/data_request?id=SOME_VALUE
+http://VERA_IP/port_49451/data_request?id=SOME_VALUE
+
+Must be rewritten to look like this:
+http://VERA_IP/port_3480/data_request?id=SOME_VALUE
+
+*A:* Someone did put out a notice here for the vera port in #913, but this looks as if is just changing how to format the url and it will go to the normal port 80 destination. "Reference #924":https://github.com/bwssytems/ha-bridge/issues/924
