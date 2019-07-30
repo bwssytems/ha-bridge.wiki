@@ -13,6 +13,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Upcoming Vera api changes":#veraapi
 * "Vera closing down port 3480":#closingport
 * "Which echo models can find HA Bridge?":#echomodels
+* "First action takes some time to actually trigger":#firstaction
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -153,3 +154,12 @@ I just tried calling http://{veraip}/port_3480/{command}. It returns a job id. A
 h4. <a name="echomodels">Q:</a> Which echo models can find HA Bridge?
 
 *A:* It seems all Echo's except for the software develpment ones will find the ha-bridge. See the reference for other information. "Reference #890":https://github.com/bwssytems/ha-bridge/issues/890
+
+h4. <a name="firstaction">Q:</a> First action takes some time to actually trigger
+
+I run HA bridge on my Synology (213j) and i am really pleased with the functionality.
+What i noticed though is that the first action that is performed after a period of inactivity takes 6 to 10 seconds to start. Potential follow up actions are much quicker (takes up about 1 second). After a few minutes of inactivity i notice the same behaviour again. The actions that i use are HTTP calls. I see the same behaviour when i test the action with the Test On / Test Off buttons.
+
+Is there a (configurable) sleep timer that i am not aware off? As far as i can see my Synology is in active mode and configured to go to sleep after 4 hours of inactivity.
+
+*A:* So, you are hitting memory cache issues on your Synology. Since these machines do not have alot of memory, anything that is not needed gets swapped out. When the bridge is called, it takes some time to swap it back in at the OS level. Either run less programs on the synology, or switch to a raspberry pi for running the bridge. "Reference #888":https://github.com/bwssytems/ha-bridge/issues/888
