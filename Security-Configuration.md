@@ -22,17 +22,20 @@ This sets a directory of your choosing to have a walled area for what can be exe
 ### Security Dialog when usernames are created
 ![Security Dialog](http://bwssystems.com/images/SecurityDialog.png)
 
-1) `Use HTTPS` - selection will require you to generate a java keytool keystore file for the ha-bridge to use. This will require the path to the keyfile and the password that was used to secure the keyfile. There are mulitple ways to add the key file. The basic way is to generate a self signed keystore using keytool as follows:
-Step 1 Open the command console
-Step 2 Run this command (Where indicate the number of days for which the certificate will be valid) keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass <password> -validity 365 -keysize 2048
+1) `Use HTTPS` - selection will require you to generate a java keytool keystore file for the ha-bridge to use. 
+ 
+This will require the path to the keyfile and the password that was used to secure the keyfile. There are mulitple ways to add the key file. The basic way is to generate a self signed keystore using keytool as follows:  
+Step 1 Open the command console  
+Step 2 Run this command (Where indicate the number of days for which the certificate will be valid) keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass <password> -validity 365 -keysize 2048  
 Step 3 Enter a password for the keystore. Note this <password> as you require this for configuring the server
-Step 4 When prompted for first name and last name, enter the domain name of the server. For example, myserver or myserver.mycompany.com.
-Step 5 Enter the other details, such as Organizational Unit, Organization, City, State, and Country.
-Step 6 When prompted with Enter key <password> for , press Enter to use the same <password> as the keystore <password>
+Step 4 When prompted for first name and last name, enter the domain name of the server. For example, myserver or myserver.mycompany.com.  
+Step 5 Enter the other details, such as Organizational Unit, Organization, City, State, and Country.  
+Step 6 When prompted with Enter key <password> for , press Enter to use the same <password> as the keystore <password>  
 Step 7 Run this command to verify the contents of the keystore keytool -list -v -keystore selfsigned.jks
-Step 8 When prompted, enter the keystore password note in Step 3. The basic information about the generated certificate is displayed. Verify that the Owner and Issuer are the same. Also, you should see the information you provided in Step 4 and 5.
-The second way is to acquire a certified certificate to use in the keyfile. Such way to get one is use letsencrypt. Once you have the certifcate files you can follow this to create the keystore: https://community.letsencrypt.org/t/tutorial-java-keystores-jks-with-lets-encrypt/34754.
-The easiest place to keep the keystore files is in your ha bridge data directory.
+Step 8 When prompted, enter the keystore password note in Step 3. The basic information about the generated  
+ certificate is displayed. Verify that the Owner and Issuer are the same. Also, you should see the information you provided in Step 4 and 5.  
+The second way is to acquire a certified certificate to use in the keyfile. Such way to get one is use letsencrypt. Once you have the certifcate files you can follow this to create the keystore: https://community.letsencrypt.org/t/tutorial-java-keystores-jks-with-lets-encrypt/34754.  
+The easiest place to keep the keystore files is in your ha bridge data directory.  
 2) `Keyfile Path` - This is the input to have the absolute path to the keyfile generated above.
 3) `Keyfile Password` - This is the password used to seucre the keyfile generated above.
 4) `Use Link Button` - This item tells the ha-bridge to operate like a hue bridge with it's link button. No device can register with the ha-bridge unless the `'Link' button is pressed on the `Bridge Devices` page. The `Link` button is only visible when this setting is checked.
