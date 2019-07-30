@@ -16,6 +16,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "First action takes some time to actually trigger":#firstaction
 * "UDP Command Orvibi S20 Smart Plug":#udporvibi
 * "Google Home changed to account.meethue.com with logins":#googlehomegone
+* "Curl -k equivalent ":#curlequiv
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -192,3 +193,11 @@ Today all my devices was gone in Google home app so I had to connect to Philips 
 Also tried to change Emulate Hue Hub Version to 1709131301
 
 *A:* Unfortunately, until Google changes the app api to not use cloud type services only, this will not be possible. They have taken away the ability to use local control from the Home. "Reference #764":https://github.com/bwssytems/ha-bridge/issues/764
+
+h4. <a name="curlequiv">Q:</a> Curl -k equivalent
+
+s there any way to do a curl -k equivalent with the bridge devices to provide an insecure SSL connection? I am trying to run commands on a Vizio TV which work using the command line and curl -k from this API: https://github.com/exiva/Vizio_SmartCast_API
+
+If I don't use the -k I get: "Error on calling url to change device state: https://192.168..."
+
+*A:* An alternative is to use the command type for ha-bridge and call curl itself. "Reference #655":https://github.com/bwssytems/ha-bridge/issues/655
