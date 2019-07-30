@@ -1,0 +1,1 @@
+# The list here comprises informational help that is gathered from the community of ha-bridge users
