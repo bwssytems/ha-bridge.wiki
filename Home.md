@@ -15,3 +15,5 @@ Go to the [Run on Android Phone](https://github.com/bwssytems/ha-bridge/wiki/Run
 Go to the [Trouble Shooting](https://github.com/bwssytems/ha-bridge/wiki/Trouble-Shooting).
 
 Go to the [Community Information](https://github.com/bwssytems/ha-bridge/wiki/Informational-Items-Collected-from-the-Community).
+
+Go to the [Run on Synology NAS](https://github.com/bwssytems/ha-bridge/wiki/Run-on-Synology-NAS).
