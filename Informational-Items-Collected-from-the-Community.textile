@@ -7,6 +7,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Alexa detects sockets as lights":#socketsaslights
 * "Alexa Room Support":#roomsupport
 * "Windows install - won't create /data or habridge.config files":#windowsinstall
+* "Map HAbridge actions to Harmony remote buttons":#mapharmony
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -81,3 +82,11 @@ I got it working well with X10 commander (for my X10 lights) however it won't sa
 
 This stops programs from editing (creating) files in Program files (x86)
 The fix for this is to either run HA-Bridge as administrator or move it out of that folder, logging on Windows as an administrator won't help. "Reference #971":https://github.com/bwssytems/ha-bridge/issues/971
+
+h4. <a name="mapharmony">Q:</a> Map HAbridge actions to Harmony remote buttons
+
+Is there any way to get a Harmony hub to recognize HA bridge as an AV device rather than a home control device (Hue)?
+
+I have working HTTP commands setup in the HA bridge, but since the hub sees HA as a Hue, the only remote buttons I can map them to are the home control buttons. I want to be able map my HA actions to any button on the remote.
+
+*A:* No, since ha-bridge emulates a Philips Hue it will be an HA device. "Reference #969":https://github.com/bwssytems/ha-bridge/issues/969
