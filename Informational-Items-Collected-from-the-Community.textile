@@ -5,6 +5,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Alexa Duplication and recalling forgotten devices":#alexadup
 * "Mapping Spark for Accept: @[*/*]@":#mappingspark
 * "Alexa detects sockets as lights":#socketsaslights
+* "Alexa Room Support":#roomsupport
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -48,4 +49,26 @@ One small niggle - I have several domoticz sockets setup in HA Bridge, but Alexa
 Is there any way for HA Bridge to identify these as sockets to Alexa at all, or is that a Hue constraint?
 
 *A:* Since ha-bridge is using the Philips hue bridge emulation, it returns all items as lights. "Reference #1006":https://github.com/bwssytems/ha-bridge/issues/1006
+
+h4. <a name="roomsupport">Q:</a> Alexa Room Support
+
+I have searched and searched, and still can't understand how to (or if its even possible to) leverage Alexa's Room support.
+
+Use case:
+Echo Dot in Living Room:
+Alexa, Turn on the Table Lamps --> Turns on the Living Room Table Lamps.
+Alexa, Turn on the Main Lights ---> Turns on the Living Room Main Lights
+Alexa, Turn on the Lights ---> Turns on All Living Room Lights.
+Bonus Points:
+Alexa, Movie Time ---> Turns off the Living Room Main Lights. Dims Living Room Table Lamps to 50%.
+Alexa, Goodnight ---> Turns off everything in the Living Room.
+
+Echo Dot in Kitchen:
+As above, but replace Living Room with Kitchen.
+
+I can handle all the downstream macros, if I can at the very least, identify the calling Alexa.
+
+Is there any way to do this - or approximate it with ha-bridge?
+
+*A:* The ha-bridge does not support the hue scenes which would work for the rooms. Alexa does have a grouping function to group devices it knows about and map it to a name. The other item is to create an ha-bridge device that turns on the groups of lights using the multi command feature. "Reference #989":https://github.com/bwssytems/ha-bridge/issues/989
 
