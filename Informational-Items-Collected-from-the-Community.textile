@@ -4,6 +4,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Echo Plus ZigBee Hub":#zigbeehub
 * "Alexa Duplication and recalling forgotten devices":#alexadup
 * "Mapping Spark for Accept: @[*/*]@":#mappingspark
+* "Alexa detects sockets as lights":#socketsaslights
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -39,3 +40,12 @@ The requested route [/api/51eac991c7e54de7971ce1229ac660a3/scenes/1/lightstates/
 ```
 
 *A:* That method is not supported in the ha-bridge and was not intended to be. I do not emulate the full api, only what needs to be handled for alexa. You can ignore it as is just an informational output message. "Reference #1010":https://github.com/bwssytems/ha-bridge/issues/1010
+
+h4. <a name="socketsaslights">Q:</a> Alexa detects sockets as lights
+
+One small niggle - I have several domoticz sockets setup in HA Bridge, but Alexa detects these as lights and you can't change that from the Alexa app.
+
+Is there any way for HA Bridge to identify these as sockets to Alexa at all, or is that a Hue constraint?
+
+*A:* Since ha-bridge is using the Philips hue bridge emulation, it returns all items as lights. "Reference #1006":https://github.com/bwssytems/ha-bridge/issues/1006
+
