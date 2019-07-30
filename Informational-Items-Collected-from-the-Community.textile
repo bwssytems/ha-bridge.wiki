@@ -3,7 +3,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Parameter 'upnpstrict' in configuration file?":#upnpstrict
 * "Echo Plus ZigBee Hub":#zigbeehub
 * "Alexa Duplication and recalling forgotten devices":#alexadup
-* "Mapping Spark for Accept: <[*/*]>":#mappingspark
+* "Mapping Spark for Accept: <pre><code>[*/*]</code></pre>":#mappingspark
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
