@@ -2,6 +2,7 @@ h2. The list here comprises informational help that is gathered from the communi
 
 * "Parameter 'upnpstrict' in configuration file?":#upnpstrict
 * "Echo Plus ZigBee Hub":#zigbeehub
+* "Alexa Duplication and recalling forgotten devices":#alexadup
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -10,3 +11,16 @@ h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 h4. <a name="zigbeehub">Q:</a> Is there a SIMPLE way to control these ZigBee devices through my Echo Plus using HA-Bridge?
 
 *A:* No, there is no API on the Echo Plus ZigBee Hub to access from the ha-bridge. Here is a link to the request to include it in amazon https://alexa.uservoice.com/forums/906892-alexa-skills-developer-voice-and-vote/suggestions/36349165-locally-control-zigbee-devices-connected-to-my-ech. "Reference #1030":https://github.com/bwssytems/ha-bridge/issues/1030
+
+h4. <a name="alexadup">Q:</a> Has anybody had a situation like mine. I have ha-bridge running on a raspberry pi 3+. The ha-bridge interface to the X10 modules (via Mochad) works great from the ha-bridge web interface.
+The problem arises when I attempt to discover - I start with the Alexa Smart Homes where I forget all devices. I refresh the Alexa page to confirm there are no devices identified.
+Then I conduct a Discover - not only do I get duplicates, but it also "recalls" previously discovered devices.
+In my ha-bridge device.db file is only 4 devices. While Alexa only finds 3 of the 4 devices, it seems to have a historical memory to recall devices that I have since removed. (I did this because Alexa starting getting very confused with 15 devices - and started duplicating) .
+All discovered devices are being called "Royal Philips Electronics smart device".
+
+Environment: 1 Echo Dot Gen 3, two Echos Gen 2s. Raspberry Pi3+ connected to X10 CM-15A for power line control.
+
+Do anybody have any suggestions as to why it duplicates and also why historical devices are recalled?
+
+*A:* Different versions of the echo may return different types to the amazon cloud. Where one light will have 
+ a description as "Royal Philips Electronics smart device" The other duplicate name will have "Dimmable Light as its description. This is an issue with the Echo's and nto the ha-bridge. "Reference #1027":https://github.com/bwssytems/ha-bridge/issues/1027
