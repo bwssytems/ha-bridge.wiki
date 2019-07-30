@@ -56,12 +56,12 @@ I have searched and searched, and still can't understand how to (or if its even 
 
 Use case:
 Echo Dot in Living Room:
-Alexa, Turn on the Table Lamps --> Turns on the Living Room Table Lamps.
-Alexa, Turn on the Main Lights ---> Turns on the Living Room Main Lights
-Alexa, Turn on the Lights ---> Turns on All Living Room Lights.
+Alexa, Turn on the Table Lamps '>' Turns on the Living Room Table Lamps.
+Alexa, Turn on the Main Lights '>' Turns on the Living Room Main Lights
+Alexa, Turn on the Lights '>' Turns on All Living Room Lights.
 Bonus Points:
-Alexa, Movie Time ---> Turns off the Living Room Main Lights. Dims Living Room Table Lamps to 50%.
-Alexa, Goodnight ---> Turns off everything in the Living Room.
+Alexa, Movie Time '>' Turns off the Living Room Main Lights. Dims Living Room Table Lamps to 50%.
+Alexa, Goodnight '>' Turns off everything in the Living Room.
 
 Echo Dot in Kitchen:
 As above, but replace Living Room with Kitchen.
