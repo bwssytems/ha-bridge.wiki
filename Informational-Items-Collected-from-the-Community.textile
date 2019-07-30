@@ -9,6 +9,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Windows install - won't create /data or habridge.config files":#windowsinstall
 * "Map HAbridge actions to Harmony remote buttons":#mapharmony
 * "How to Create Vera Scenes?":#verascenes
+* "Run two commands with one HA Bridge Device (Yamaha AV)":#yamahatwo
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -104,3 +105,15 @@ I want to use my Vera Scenes inside Alexa Routines to enhance WAF, but if the ro
 eg I have a Routine called "Bedtime" which equals this Vera Scene = Turn off lounge lights, rumpus room lights, set Downstairs nest to 16c, turn on Main bedroom Lamps.
 
 *A:* Setting "No State (Do not update state for device)" to "true" does indeed solve the problem and cause Scene's to work properly when the "device" is included in an Alexa Routine. "Reference #962":https://github.com/bwssytems/ha-bridge/issues/962
+
+h4. <a name="yamahatwo">Q:</a> Run two commands with one HA Bridge Device (Yamaha AV)
+
+*A:* I've seen a post asking how people can use HA Bridge to turn on there Yamaha Amps, here's some info I have dug up.
+
+http://www.hifi-forum.de/viewthread-276-7262.html
+
+https://www.heimkino-praxis.com/yamaha-netzwerk-steuerung/
+
+https://www.andreas-edler.de/blog/2017/01/yamaha-av-receiver-mit-amazon-echo-steuern/
+
+"Reference #930":https://github.com/bwssytems/ha-bridge/issues/930
