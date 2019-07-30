@@ -18,9 +18,9 @@ This sets a directory of your choosing to have a walled area for what can be exe
 
 ## Security Dialog
 ### Security Dialog when _NO_ usernames are created
-![First Time Security Dialog](http://bwssystems.com/images/SecurityDialogFirst.png)
+![First Time Security Dialog](http://bwssystems.com/images/securitydialogfirst.png)
 ### Security Dialog when usernames are created
-![Security Dialog](http://bwssystems.com/images/SecurityDialog.png)
+![Security Dialog](http://bwssystems.com/images/securitydialog.png)
 
 1) `Use HTTPS` - selection will require you to generate a java keytool keystore file for the ha-bridge to use.
 
