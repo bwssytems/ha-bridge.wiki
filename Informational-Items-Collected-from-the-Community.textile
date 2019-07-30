@@ -169,7 +169,9 @@ h4. <a name="udporvibi">Q:</a> UDP Command Orvibi S20 Smart Plug
 
 Has anyone got the UDP command working for the Orvibo S20 switches? And can you share your configuration?
 
-*A:* he Orvibo S20 protocol can be found [here](https://web.archive.org/web/20170705074530/https://stikonas.eu/wordpress/2015/02/24/reverse-engineering-orvibo-s20-socket/). You have to add an UDP subscribe before each and an UDP on or off command:
+*A:* he Orvibo S20 protocol can be found "here":https://web.archive.org/web/20170705074530/https://stikonas.eu/wordpress/2015/02/24/reverse-engineering-orvibo-s20-socket/
+
+You have to add an UDP subscribe before each and an UDP on or off command:
 
 My 'on' command:
 [{"item":"udp://**S20 IP**:10000/0x6864001e636c**S20 MAC**202020202020**REVERSE S20 MAC**202020202020","type":"udpDevice","delay":"100","count":"2"},
