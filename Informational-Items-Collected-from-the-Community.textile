@@ -14,6 +14,7 @@ h2. The list here comprises informational help that is gathered from the communi
 * "Vera closing down port 3480":#closingport
 * "Which echo models can find HA Bridge?":#echomodels
 * "First action takes some time to actually trigger":#firstaction
+* "UDP Command Orvibi S20 Smart Plug":#udporvibi
 
 h4. <a name="upnpstrict">Q:</a> Parameter "upnpstrict" in configuration file?
 
@@ -163,3 +164,21 @@ What i noticed though is that the first action that is performed after a period 
 Is there a (configurable) sleep timer that i am not aware off? As far as i can see my Synology is in active mode and configured to go to sleep after 4 hours of inactivity.
 
 *A:* So, you are hitting memory cache issues on your Synology. Since these machines do not have alot of memory, anything that is not needed gets swapped out. When the bridge is called, it takes some time to swap it back in at the OS level. Either run less programs on the synology, or switch to a raspberry pi for running the bridge. "Reference #888":https://github.com/bwssytems/ha-bridge/issues/888
+
+h4. <a name="udporvibi">Q:</a> UDP Command Orvibi S20 Smart Plug
+
+Has anyone got the UDP command working for the Orvibo S20 switches? And can you share your configuration?
+
+*A:* he Orvibo S20 protocol can be found [here](https://web.archive.org/web/20170705074530/https://stikonas.eu/wordpress/2015/02/24/reverse-engineering-orvibo-s20-socket/). You have to add an UDP subscribe before each and an UDP on or off command:
+
+My 'on' command:
+[{"item":"udp://**S20 IP**:10000/0x6864001e636c**S20 MAC**202020202020**REVERSE S20 MAC**202020202020","type":"udpDevice","delay":"100","count":"2"},
+{"item":"udp://**S20 IP**:10000/0x686400176463**S20 MAC**2020202020200000000001","type":"udpDevice","delay":"100","count":"2"}]
+
+My 'off' command:
+[{"item":"udp://**S20 IP**:10000/0x6864001e636c**S20 MAC**202020202020**REVERSE S20 MAC**202020202020","type":"udpDevice","delay":"100","count":"2"},
+{"item":"udp://**S20 IP**:10000/0x686400176463**S20 MAC**2020202020200000000000","type":"udpDevice","delay":"100","count":"2"}]
+
+Replace **S20 MAC** with the mac address of your S20 in hex and the same in revers order for **REVERSE S20 MAC**.
+
+"Reference #828":https://github.com/bwssytems/ha-bridge/issues/828
