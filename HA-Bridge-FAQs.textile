@@ -65,7 +65,7 @@ h4. <a name="apps">Q:</a> Can I use the ha-bridge with official and third party 
 
 h4. <a name="huereleaseversion">Q:</a> The HUE app says I need to update the firmware version, how do I do that?
 
-*A:* The ha-bridge version >= 4.0.0 Bridge Control page has an Emulate HUE Hub Version input. Check "Philips release notes webpage":http://www2.meethue.com/en-us/release-notes/bridge/ for the latest firmware version.
+*A:* The ha-bridge version >= 4.0.0 Bridge Control page has an Emulate HUE Hub Version input. Check "Philips release notes webpage":https://www2.meethue.com/en-us/support/release-notes/bridge/ for the latest firmware version.
 
 h4. <a name="huev2rooms">Q:</a> How come the Philips HUE app ver 2 can't create rooms on the ha-bridge?
 
