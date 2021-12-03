@@ -20,6 +20,7 @@ h2. General FAQs
 * "Will my FireTV stick/box control the ha-bridge?":#firetv
 * "My Echo 2nd Gen does not find the ha-bridge?":#echo2ndgen
 * "Ha-bridge errors when running with Java9?":#java9tweak
+* "Sending Mochad commands with TCP":#mochadcmd
 
 h3=. General
 
@@ -182,3 +183,7 @@ h4. <a name="echo2ndgen">Q:</a> My Echo 2nd Gen does not find the ha-bridge?
 h4. <a name="java9tweak">Q:</a> Ha-bridge errors when running with Java9?
 
 *A:* This is only if you are running versions prior to v5.2.2 as the dependency has been removed. You have to add `--add-modules java.xml.bind` to invoke the ha-bridge using Java9.
+
+h4. <a name="mochadcmd">Q:</a> Send Mochad command with TCP
+
+*A:* The formatting for a Mochad command is has a few needs to be properly read. there needs to be a <space> and a <newline> char at the end of the string ie: tcp://192.168.1.1:1099/pl a1 on \n.
