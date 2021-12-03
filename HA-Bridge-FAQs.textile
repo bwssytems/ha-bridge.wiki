@@ -186,4 +186,4 @@ h4. <a name="java9tweak">Q:</a> Ha-bridge errors when running with Java9?
 
 h4. <a name="mochadcmd">Q:</a> Send Mochad command with TCP
 
-*A:* The formatting for a Mochad command is has a few needs to be properly read. there needs to be a <space> and a <newline> char at the end of the string ie: tcp://192.168.1.1:1099/pl a1 on \n.
+*A:* The formatting for a Mochad command is has a few needs to be properly read. there needs to be a <space> and a <newline> char at the end of the string ie: tcp://192.168.1.1:1099/pl a1 on \n
